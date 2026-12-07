@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weekly Timetable</title>
+</head>
+<body>
+  <table border="1">
+    <caption>Weekly Timetable - Class BSCS-1</caption>
+    <tr>
+      <th>Time</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th>
+    </tr>
+
+    <tr>
+      <th>9:00 - 10:00</th>
+      <!-- course code in bold, room number on a second line (<br>) -->
+      <td><b>CS101</b><br>Room 12</td>
+      <td>Math</td>
+      <td>English</td>
+      <td>Physics</td>
+      <td>Math</td>
+    </tr>
+
+    <tr>
+      <th>10:00 - 11:00</th>
+      <td>Physics</td>
+      <td>English</td>
+      <!-- Lab joins two rows of the Wednesday column -->
+      <td rowspan="2">CS101 Lab<br>(2 hours)</td>
+      <td>CS101</td>
+      <td>Physics</td>
+    </tr>
+
+    <tr>
+      <th>11:00 - 12:00</th>
+      <td>English</td>
+      <td>CS101</td>
+      <!-- no Wednesday cell here because the lab cell above covers it -->
+      <td>Math</td>
+      <td>English</td>
+    </tr>
+
+    <!-- Lunch row joins all 6 columns into one cell -->
+    <tr>
+      <th colspan="6">Lunch Break</th>
+    </tr>
+
+    <tr>
+      <th>1:00 - 2:00</th>
+      <td>Math</td>
+      <td>Physics</td>
+      <td>English</td>
+      <td>CS101</td>
+      <td>Free</td>
+    </tr>
+  </table>
+</body>
+</html>

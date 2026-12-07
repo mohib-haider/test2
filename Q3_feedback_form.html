@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Travel Feedback Form</title>
+</head>
+<body>
+  <h1>Trip Feedback</h1>
+  <form>
+    <p>
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+    </p>
+
+    <p>
+      <label for="pass">Account Password:</label>
+      <!-- type="password" shows dots -->
+      <input type="password" id="pass">
+    </p>
+
+    <p>
+      <label for="date">Trip Date:</label>
+      <input type="date" id="date">
+    </p>
+
+    <p>
+      <label for="budget">Budget:</label>
+      <input type="range" id="budget" min="10000" max="100000">
+    </p>
+
+    <p>
+      <label for="fav">Favorite Destination:</label>
+      <input type="text" id="fav" list="cities">
+      <datalist id="cities">
+        <option value="Hunza">
+        <option value="Murree">
+        <option value="Swat">
+        <option value="Lahore">
+        <option value="Skardu">
+      </datalist>
+    </p>
+
+    <p>
+      <label for="places">Places Visited (hold Ctrl to select many):</label><br>
+      <select id="places" multiple>
+        <option>Hunza</option>
+        <option>Murree</option>
+        <option>Swat</option>
+        <option>Naran</option>
+        <option>Skardu</option>
+      </select>
+    </p>
+
+    <fieldset>
+      <legend>Travel Type</legend>
+      <!-- same name="travel" means only one radio can be chosen -->
+      <input type="radio" id="solo" name="travel" value="solo">
+      <label for="solo">Solo</label>
+      <input type="radio" id="family" name="travel" value="family">
+      <label for="family">Family</label>
+      <input type="radio" id="group" name="travel" value="group">
+      <label for="group">Group</label>
+    </fieldset>
+
+    <p>
+      <label for="comments">Comments:</label><br>
+      <textarea id="comments" rows="5" cols="30"></textarea>
+    </p>
+
+    <p>
+      <input type="checkbox" id="offers">
+      <label for="offers">Send me offers</label>
+    </p>
+
+    <button type="submit">Send</button>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>

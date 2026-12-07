@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Layout</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; }
+
+    .page {
+      display: grid;
+      grid-template-columns: 200px 1fr;  /* 200px + remaining space */
+      gap: 10px;
+    }
+    header, footer {
+      grid-column: 1 / -1;               /* span both columns */
+    }
+    header  { background-color: #f4a261; padding: 20px; }
+    aside   { background-color: #90be6d; padding: 20px; }
+    main    { background-color: #a9d6e5; padding: 20px; min-height: 300px; }
+    footer  { background-color: #e5989b; padding: 20px; }
+
+    /* Screens narrower than 600px: single column */
+    @media (max-width: 599px) {
+      .page {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>Header</header>
+    <aside>Sidebar</aside>
+    <main>Main content</main>
+    <footer>Footer</footer>
+  </div>
+</body>
+</html>

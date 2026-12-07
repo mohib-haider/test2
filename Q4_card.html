@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shoe Card</title>
+  <style>
+    .card {
+      width: 300px;
+      margin: 40px auto;               /* auto left/right = centered */
+      border: 1px solid #ccc;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      overflow: hidden;                /* keeps image inside rounded corners */
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-6px);     /* lifts the card */
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    }
+    .card img {
+      width: 100%;                     /* fills card width */
+      display: block;
+    }
+    /* padding only for text, not the image */
+    .card h3 {
+      color: #1a5fb4;
+      margin: 0;
+      padding: 15px 15px 0 15px;
+    }
+    .card p {
+      color: gray;
+      padding: 0 15px;
+    }
+    .btn {
+      display: inline-block;
+      margin: 0 15px 15px 15px;
+      padding: 10px 20px;
+      background-color: #1a5fb4;
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+    .btn:hover {
+      background-color: #0f3d78;       /* darker */
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="shoes.jpg" alt="Running shoes">
+    <h3>Running Shoes</h3>
+    <p>Light and comfortable for daily running.</p>
+    <a href="#" class="btn">Buy Now</a>
+  </div>
+</body>
+</html>

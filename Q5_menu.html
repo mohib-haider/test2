@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Menu Bar</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; }
+
+    nav {
+      position: sticky;          /* stays on top while scrolling */
+      top: 0;
+      background-color: #222;
+    }
+    nav ul {
+      list-style: none;          /* removes bullets */
+      margin: 0;
+      padding: 0;
+      display: flex;             /* one horizontal line */
+      gap: 10px;
+    }
+    nav a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      padding: 15px 20px;
+    }
+    nav a:hover {
+      background-color: #555;
+    }
+    nav a.active {
+      background-color: #e67e22; /* always highlighted */
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="#" class="active">Home</a></li>
+      <li><a href="#">Courses</a></li>
+      <li><a href="#">Events</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Extra text so the page can scroll -->
+  <div style="padding: 20px;">
+    <p>Scroll down: the menu stays at the top.</p>
+    <p style="height: 600px;">Lots of text here...</p>
+    <p style="height: 600px;">More text here...</p>
+    <p style="height: 600px;">Even more text here...</p>
+  </div>
+</body>
+</html>
